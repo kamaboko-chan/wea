@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>現在の天気</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>今日の天気</h1>
+    </header>
+    <main>
+
+        <div class="container">
+            <h2>福岡の天気</h2>
+
+            <div id="weather-result">
+                <div id="weather-icon">？</div>
+                <p id="weather-text">ボタンを押して取得</p>
+                <p id="temperature">--℃</p>
+                <p id="humidity">湿度: --%</p>
+                
+            </div>
+
+            <button id="get-weather-btn">天気を更新</button>
+
+            <section class="nation-container">
+                <h2>日本の気温トピック</h2>
+                <div id="hottest" class="topic-card">
+                    <h3>一番暑い場所</h3>
+                    <p id="hottest-name">—</p>
+                    <p id="hottest-temp">--℃</p>
+                    <p id="hottest-hum">湿度: --%</p>
+                    <ul id="hottest-list"></ul>
+                </div>
+
+                <div id="coldest" class="topic-card">
+                    <h3>一番寒い場所</h3>
+                    <p id="coldest-name">—</p>
+                    <p id="coldest-temp">--℃</p>
+                    <p id="coldest-hum">湿度: --%</p>
+                    <ul id="coldest-list"></ul>
+                </div>
+            </section>
+
+ 
+    </main>
+    <footer>
+        <p>© おざっすSite</p>
+    </footer>
+
+</body>
+
+</html>
